@@ -1,7 +1,8 @@
 # VIZ-COAST
 
 Code for **Using VLM Reasoning to Constrain Task and Motion Planning**
-([arXiv:2510.25548](https://arxiv.org/abs/2510.25548), [PDF](https://arxiv.org/pdf/2510.25548)).
+([arXiv:2510.25548](https://arxiv.org/abs/2510.25548), [PDF](https://arxiv.org/pdf/2510.25548),
+[project page](https://commalab.org/papers/vizcoast/)).
 
 **Authors:** Muyang Yan, Miras Mengdibayev, Ardon Floros, Weihang Guo, Lydia E. Kavraki, Zachary Kingston
 
